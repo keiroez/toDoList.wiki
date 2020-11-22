@@ -9,3 +9,9 @@ A gestão da entrega é o conjunto de **atividades realizadas com o objetivo de 
 O ideal para a gestão da entrega do produto é utilizar um software que **acompanhe**, **documente** todas as etapas da entrega e sugira pontos de **melhorias**. Contudo, a equipe pode usar os artefatos da Gestão da qualidade e Metodologia de desenvolvimento para acompanhar e documentar o progresso. As sugestões para melhoria podem surgir conforme a equipe for adquirindo experiência e através da análise do planejado, realização dos prazos e esforço empregado.
 
 Através da análise do que foi prometido e que será entregue ao cliente é possível diversificar a entrega e rastrear os pedidos. A resolução de problemas pode ser mais ágil por causa do método **produção puxada** da mentalidade _Lean_ e o sentimento de entrega mais ágil pode ser potencializado pela facilitação das informações para o cliente. Isto pode ser feito através de sucessivas reuniões para _teste do produto_ ao longo do desenvolvimento em momentos importantes.
+
+## Referências bibliográficas
+
+[https://www.intelipost.com.br/blog/gerenciamento-de-entregas-entenda-o-que-voce-precisa-saber-para-a-sua-operacao/](https://www.intelipost.com.br/blog/gerenciamento-de-entregas-entenda-o-que-voce-precisa-saber-para-a-sua-operacao/)
+
+[https://www.gkofrete.com.br/gestao-de-entregas](https://www.gkofrete.com.br/gestao-de-entregas)
