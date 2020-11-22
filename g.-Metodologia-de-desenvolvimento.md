@@ -9,3 +9,5 @@ Para o gerenciamento do projeto vai ser utilizado a metodologia ágil SCRUM, par
 
 ## KANBAN
 As atividades devem ser expostas através de um quadro KANBAN com as colunas “A fazer”, “Em Andamento” e “Concluído” de forma que fique fácil acompanhar o fluxo de trabalho e identificar os possíveis problema que atrase o projeto.
+
+Referência: https://tegra.com.br/metodologia-agile/#:~:text=A%20metodologia%20Agile%20surgiu%20em,a%20qualidade%20do%20produto%20final.
