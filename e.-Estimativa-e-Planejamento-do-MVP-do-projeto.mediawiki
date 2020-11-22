@@ -1,0 +1,73 @@
+=Estimativa e Planejamento do MVP do projeto=
+
+{| class="wikitable" 
+|- style="text-align:center;"
+! Recurso
+! Como fazer
+! Aplicação Web (tempo)
+! Aplicação Mobile (tempo)
+|-
+| 1. Integração e disponibilidade dos dados
+| Criando um servidor em nuvem para armazenar as informações e disponibilizá-las através de uma API Rest
+| colspan="2" | * 16 horas de desenvolvimento para criar a API Rest<br />
+
+* 8 horas de desenvolvimento para configurar um servidor em cloud e disponibilizar o serviço<br />
+
+* 16 horas para configurar o ambiente de desenvolvimento Web e Mobile consumindo a API
+|-
+| 2. Acesso dos usuários às suas informações armazenadas
+| Permitindo a criação de contas para geração de login e senha para diferenciar cada usuário
+| * 4 horas de desenvolvimento da página de login, permitindo também a criação de contas
+| * 4 horas de desenvolvimento para a tela de login, permitindo também a criação de contas
+|-
+| 3. Interface para mostrar as Metas movê-las entre as colunas de To Do, In Progress e Done
+| Desenvolvendo interfaces Web e Mobile contendo as colunas desejadas, onde o usuário poderá movê-las de acordo com a sua situação atual.
+| * 24 horas de desenvolvimento na criação da página principal contendo as três colunas e permitindo a movimentação destas por qualquer uma
+| * 8 horas de desenvolvimento da tela de To Do<br />
+
+* 8 horas de desenvolvimento da tela de In Progress<br />
+
+* 8 horas de desenvolvimento na tela de Done
+|-
+| 4. Interface para criação de novas metas
+| Desenvolvendo interface Web e Mobile para criar novas metas
+| * 8 horas para criação de modal para inserção de nova meta, permitindo também adicionar as novas tarefas
+| * 8 horas para desenvolvimento da tela de criação de metas, permitindo também adicionar novas tarefas
+|-
+| 5. Interface para criação de novas tarefas nas metas
+| Desenvolvendo interface Web e Mobile para criar novas tarefas
+| * 8 horas de desenvolvimento para criação de modal para inserção de nova tarefa na meta
+| * 8 horas para desenvolvimento da tela de criação de tarefas
+|-
+| 6. Integração dos recursos
+| Integrar todas as páginas web e telas mobile para se comunicarem entre si e consumirem os dados da API Rest
+| * 24 horas de desenvolvimento para integrar o módulo Web
+| * 24 horas de desenvolvimento para integrar o módulo mobile
+|}
+
+==Estimativas de Desenvolvimento==
+
+Abaixo está a quantidade de horas estimadas para o desenvolvimento do MVP, sendo as numerações de acordo com a numeração do recurso:
+
+# 16 + 8 + 16 = '''40 horas'''
+
+# 4 + 4 = '''8 horas'''
+
+# 24 + 24 = '''48 horas'''
+
+# 8 + 8 = '''16 horas'''
+
+# 8 + 8 = '''16 horas'''
+
+# 24 + 24 = '''48 horas'''
+
+Total de horas estimadas = '''176 horas''' de desenvolvimento. 
+
+Como a equipe é formada por '''4 desenvolvedores''', a média de distribuição de horas para cada um é de '''176 / 4 = 44 horas individuais'''. 
+
+Levando em conta que cada desenvolvedor possui apenas '''4 horas diárias''' livres para disponibilidade no projeto, seriam necessários '''11 dias''' de desenvolvimento para cada integrante cumprir suas tarefas. 
+Cerca de '''duas a três semanas''' para a conclusão do projeto.
+
+==Referências:==
+
+* [[https://www.caroli.org/en/tothepoint-estimate-mvp-overall-product-effort/]]
